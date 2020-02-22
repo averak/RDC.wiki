@@ -31,7 +31,7 @@ GET
 #### Response
 ```json
 {
-    score: Number // 1~5 のスコア
+    score: Number
 }
 ```
 
@@ -47,9 +47,9 @@ POST
 #### body
 ```json
 {
-    name: String, // ダジャレを発言した人の名前
-    sentence: String, // ダジャレ
-    score: Number, // ダジャレのスコア（1~5）
+    name: String,
+    sentence: String,
+    score: Number,
 }
 ```
 #### Response
