@@ -23,7 +23,7 @@ GET
 #### method
 GET
 #### query
-* sentence: String, // ダジャレ
+* joke: String, // ダジャレ
 #### headers
 ```
 'Content-Type':'application/json'
@@ -47,8 +47,8 @@ POST
 #### body
 ```json
 {
+  joke: String,
   name: String,
-  sentence: String,
   score: Number
 }
 ```
@@ -71,9 +71,8 @@ GET
 #### Response
 ```json
 {
-  ranks: [
+  jokes: [
     {
-      rank: Number,
       joke: String,
       name: String,
       score: Number
