@@ -1,4 +1,4 @@
 Welcome to the RDC wiki!
 
 ## Documents
-- [api](https://github.com/AjxLab/RDC/wiki/api)
+* [api](https://github.com/AjxLab/RDC/wiki/api)
