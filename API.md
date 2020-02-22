@@ -57,7 +57,7 @@ None
 
 ### ダジャレを検索するAPI
 #### URI
-/joke/find
+/joke/search
 #### method
 GET
 #### query
