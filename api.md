@@ -30,7 +30,26 @@ GET
 ```
 ##### Response
 ```json
-{
+{****
     score: Number // 1~5 のスコア
 }
 ```
+
+### ダジャレを登録するAPI
+#### URI
+/joke/evaluate
+##### method
+POST
+##### headers
+```
+'Content-Type':'application/json'
+```
+##### body
+```json
+{
+    name: String, // ダジャレを発言した人の名前
+    sentence: String, // ダジャレ
+}
+```
+##### Response
+None
