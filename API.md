@@ -63,7 +63,7 @@ GET
 #### query
 * keyword: String, // 検索するキーワード
 * name: String, // 検索対象人物
-* score: Number, // スコア（1~5）
+* score: Number, // スコア（0.0~100.0）
 #### headers
 ```
 'Content-Type':'application/json'
