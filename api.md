@@ -2,15 +2,15 @@
 ### ダジャレか判定するAPI
 #### URI
 /joke/judge
-##### method
+#### method
 GET
-##### query
+#### query
 * sentence: String, // ダジャレと思われる１文
-##### headers
+#### headers
 ```
 'Content-Type':'application/json'
 ```
-##### Response
+#### Response
 ```json
 {
     is_joke: Boolean
@@ -20,15 +20,15 @@ GET
 ### ダジャレを評価するAPI
 #### URI
 /joke/evaluate
-##### method
+#### method
 GET
-##### query
+#### query
 * sentence: String, // ダジャレ
-##### headers
+#### headers
 ```
 'Content-Type':'application/json'
 ```
-##### Response
+#### Response
 ```json
 {
     score: Number // 1~5 のスコア
@@ -38,18 +38,19 @@ GET
 ### ダジャレを登録するAPI
 #### URI
 /joke/evaluate
-##### method
+#### method
 POST
-##### headers
+#### headers
 ```
 'Content-Type':'application/json'
 ```
-##### body
+#### body
 ```json
 {
     name: String, // ダジャレを発言した人の名前
     sentence: String, // ダジャレ
+    score: Number, // ダジャレのスコア（1~5）
 }
 ```
-##### Response
+#### Response
 None
