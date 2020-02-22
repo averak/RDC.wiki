@@ -30,7 +30,7 @@ GET
 ```
 ##### Response
 ```json
-{****
+{
     score: Number // 1~5 のスコア
 }
 ```
