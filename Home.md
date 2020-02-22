@@ -1,1 +1,1 @@
-* [API](https://github.com/AjxLab/RDC/wiki/api)
+* [API](https://github.com/AjxLab/RDC/wiki/API)
