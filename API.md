@@ -13,7 +13,7 @@ GET
 #### Response
 ```json
 {
-    is_joke: Boolean
+  is_joke: Boolean
 }
 ```
 
@@ -31,7 +31,7 @@ GET
 #### Response
 ```json
 {
-    score: Number
+  score: Number
 }
 ```
 
@@ -47,10 +47,37 @@ POST
 #### body
 ```json
 {
-    name: String,
-    sentence: String,
-    score: Number,
+  name: String,
+  sentence: String,
+  score: Number
 }
 ```
 #### Response
 None
+
+### ダジャレを検索するAPI
+#### URI
+/joke/find
+#### method
+GET
+#### query
+* keyword: String, // 検索するキーワード
+* name: String, // 検索対象人物
+* score: Number, // スコア（1~5）
+#### headers
+```
+'Content-Type':'application/json'
+```
+#### Response
+```json
+{
+  ranks: [
+    {
+      rank: Number,
+      joke: String,
+      name: String,
+      score: Number
+    }
+  ]  
+}
+```
