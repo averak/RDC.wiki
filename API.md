@@ -48,7 +48,7 @@ POST
 ```json
 {
   joke: String,
-  name: String,
+  author: String,
   score: Number
 }
 ```
@@ -62,7 +62,7 @@ None
 GET
 #### query
 * keyword: String, // 検索するキーワード
-* name: String, // 検索対象人物
+* author: String, // 検索対象人物
 * score: Number, // スコア（0.0~100.0）
 #### headers
 ```
@@ -74,7 +74,7 @@ GET
   jokes: [
     {
       joke: String,
-      name: String,
+      author: String,
       score: Number
     }
   ]  
