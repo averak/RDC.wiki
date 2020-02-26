@@ -5,7 +5,7 @@
 #### method
 GET
 #### query
-* sentence: String, // ダジャレと思われる１文
+* joke: String, // ダジャレと思われる１文
 #### headers
 ```
 'Content-Type':'application/json'
